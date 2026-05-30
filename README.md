@@ -17,35 +17,9 @@ You need to find the unique hardware ID of the keyboard you want to modify so yo
   `lsusb` 
 
 Outupt in my case:
-    anshul@anshul-Ubuntu:~$ lsusb
-    
-    Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-    
-    Bus 001 Device 002: ID 325d:6310          USB DISK 2.0
-    
-    Bus 001 Device 003: ID 0db0:0076 Micro Star International MYSTIC LIGHT 
-    
-    Bus 001 Device 004: ID 0e8d:0616 MediaTek Inc. Wireless_Device
-    
-    Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
-    
-    Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-    
-    Bus 003 Device 002: ID 174c:2074 ASMedia Technology Inc. ASM1074 High-Speed hub
-    
-    Bus 003 Device 003: ID 1532:0a24 Razer USA, Ltd Razer BlackWidow V3 Tenkeyless
-    
-    Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
-    
-    Bus 004 Device 002: ID 174c:3074 ASMedia Technology Inc. ASM1074 SuperSpeed hub
-    
-    Bus 005 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-    
-    Bus 006 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-    
-    **Bus 006 Device 002: ID 1ea7:0066 SHARKOON Technologies GmbH [Mediatrack Edge Mini Keyboard]**
-    
-    Bus 007 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+
+<img width="1263" height="481" alt="image" src="https://github.com/user-attachments/assets/b0ec3baa-540f-4c1c-a297-9e187c45f11c" />
+
 
 The keyboard with the problem: Bus 006 Device 002: ID 1ea7:0066 SHARKOON Technologies GmbH [Mediatrack Edge Mini Keyboard]
 
@@ -64,6 +38,9 @@ keyd relies on a configuration file to know which keys to change.
 ##### Save and exit the editor
 Press `Ctrl` + `O`, then hit `Enter` to save.
 Press `Ctrl` + `X` to exit the text editor.
+
+<img width="1263" height="487" alt="image" src="https://github.com/user-attachments/assets/1354e522-d713-40b0-a265-c7adf1b81299" />
+
 
 ### 4. Start and enable the service(keyd)
  Now, tell the system to apply this configuration right now and ensure it runs automatically every time your computer boots up.
